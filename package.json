@@ -1,20 +1,18 @@
 {
-  "name": "oneproduct",
+  "name": "oneproduct-mern",
   "version": "1.0.0",
-  "main": "index.js",
+  "description": "MERN Stack E-commerce Application",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev:backend": "cd backend && npm start",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "start": "cd backend && npm start"
   },
-  "keywords": [],
+  "keywords": ["mern", "ecommerce"],
   "author": "",
   "license": "ISC",
-  "description": "",
-  "dependencies": {
-    "bcrypt": "^6.0.0",
-    "cookie-parser": "^1.4.7",
-    "express": "^5.1.0",
-    "jsonwebtoken": "^9.0.2",
-    "mongoose": "^8.18.2",
-    "multer": "^2.0.2"
+  "devDependencies": {
+    "concurrently": "^8.2.0"
   }
 }
